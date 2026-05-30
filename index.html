@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Requesto – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --primary: #6C63FF;
+      --bg: #0D0D1A;
+      --surface: #1A1A2E;
+      --card: #16213E;
+      --border: #2A2A4A;
+      --text: #E8E8F0;
+      --text-sub: #9898B8;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #6C63FF 0%, #5752D4 100%);
+      padding: 60px 24px 40px;
+      text-align: center;
+    }
+    header .icon {
+      width: 72px; height: 72px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 18px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 36px; margin-bottom: 16px;
+    }
+    header h1 { font-size: 2rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
+    header p { color: rgba(255,255,255,0.75); font-size: 1rem; }
+    header .date { color: rgba(255,255,255,0.5); font-size: 0.875rem; margin-top: 8px; }
+    .container { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: rgba(108,99,255,0.1);
+      border: 1px solid rgba(108,99,255,0.3);
+      border-radius: 12px; padding: 14px 20px;
+      margin-bottom: 36px; width: 100%;
+    }
+    .badge svg { flex-shrink: 0; }
+    .badge p { font-size: 0.9rem; font-weight: 600; color: var(--text); }
+    section { margin-bottom: 32px; }
+    h2 {
+      font-size: 1rem; font-weight: 700; letter-spacing: 0.05em;
+      color: var(--primary); text-transform: uppercase; margin-bottom: 10px;
+    }
+    p { color: var(--text); font-size: 0.95rem; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 0.95rem; color: var(--text); margin-bottom: 6px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 8px;
+    }
+    footer { text-align: center; padding: 32px 24px; color: var(--text-sub); font-size: 0.85rem; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#F4F4FF; --surface:#fff; --card:#eeeeff; --border:#dddde8; --text:#1A1A2E; --text-sub:#666688; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="icon">⚡</div>
+    <h1>Privacy Policy</h1>
+    <p>Requesto – Mobile API Tester</p>
+    <p class="date">Last updated: May 30, 2026</p>
+  </header>
+
+  <div class="container">
+    <div class="badge">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6C63FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <p>Requesto does not collect, sell, or share any personal data. All your data stays on your device.</p>
+    </div>
+
+    <section>
+      <h2>1. Introduction</h2>
+      <div class="card">
+        <p>Welcome to Requesto ("the App"), a mobile REST API testing tool developed for software developers and QA testers. This Privacy Policy explains how we handle information in connection with your use of the App.</p>
+        <p>By using Requesto, you agree to the practices described in this policy.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Information We Do NOT Collect</h2>
+      <div class="card">
+        <p>Requesto is designed with privacy as a core principle. We do NOT collect, transmit, or store any of the following:</p>
+        <ul>
+          <li>Personal identification information (name, email, phone number)</li>
+          <li>Account or login credentials you enter into the app</li>
+          <li>API keys, bearer tokens, or authentication data</li>
+          <li>HTTP request or response content you send or receive</li>
+          <li>Location data or device identifiers</li>
+          <li>Analytics or usage tracking data sent to our servers</li>
+        </ul>
+        <p>All data you create inside the App is stored exclusively on your device using local storage.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Local Data Storage</h2>
+      <div class="card">
+        <p>The App stores the following data locally on your device only:</p>
+        <ul>
+          <li>Request collections (names, URLs, headers, body content, auth tokens)</li>
+          <li>Request history (recent API calls and their responses)</li>
+          <li>App preferences (theme mode, language selection)</li>
+        </ul>
+        <p>This data never leaves your device unless you explicitly use the "Share as cURL" or "Copy Response" features. We have no access to this data.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Network Requests</h2>
+      <div class="card">
+        <p>Requesto sends HTTP/HTTPS requests exclusively to the URLs you specify. The App acts as an HTTP client — it does not route your requests through any Requesto servers or proxies. Your API calls go directly from your device to your target server.</p>
+        <p>Internet permission is required solely to enable you to send API requests to external servers of your choosing.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Third-Party Services</h2>
+      <div class="card">
+        <p>Requesto does not integrate with any third-party analytics, advertising, crash reporting, or data collection services. Libraries used:</p>
+        <ul>
+          <li><strong>Google Fonts</strong> – downloads fonts at runtime for display purposes only. May make standard HTTP requests to Google's servers.</li>
+          <li><strong>Flutter framework</strong> – open-source, no data collection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>6. Data Security</h2>
+      <div class="card">
+        <p>Since all data is stored locally on your device, its security depends on your device security settings. We recommend using a screen lock and keeping your OS updated.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <div class="card">
+        <p>Requesto is intended for software developers and technical professionals. The App is not directed at children under the age of 13. We do not knowingly collect any information from children.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>8. Your Rights</h2>
+      <div class="card">
+        <p>Since we do not collect any personal data, there is nothing on our servers to access or delete. All data on your device can be cleared anytime by:</p>
+        <ul>
+          <li>Using the "Clear History" option within the App</li>
+          <li>Deleting collections and saved requests within the App</li>
+          <li>Uninstalling the App, which removes all locally stored data</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>9. Changes to This Policy</h2>
+      <div class="card">
+        <p>We may update this Privacy Policy from time to time. Any changes will be reflected in an updated "Last updated" date. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 Requesto. All rights reserved.</p>
+    <p>Package: com.M77med.requesto</p>
+  </footer>
+</body>
+</html>
